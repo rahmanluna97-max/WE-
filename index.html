@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Last Harbor — Code + Preview</title><style>
+*{box-sizing:border-box}body{margin:0;background:#0b1119;color:#e8edf3;font:14px system-ui}header{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid #293543;background:#101a26}header strong{letter-spacing:.12em;color:#d9c59a}header span{color:#aab7c4;font-size:12px}.workspace{display:grid;grid-template-columns:1fr 1fr;height:calc(100vh - 58px)}.pane{min-width:0;display:flex;flex-direction:column}.pane+ .pane{border-left:1px solid #293543}.bar{height:42px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;background:#131f2c;color:#d9c59a;font-size:11px;letter-spacing:.12em}.bar button{background:transparent;color:#d9c59a;border:1px solid #526070;padding:6px 10px;cursor:pointer}textarea{flex:1;resize:none;width:100%;border:0;outline:0;padding:16px;background:#080e15;color:#c9d7e5;font:12px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;tab-size:2}iframe{width:100%;height:100%;border:0;background:#07111d}.hint{padding:8px 14px;color:#8d9dad;background:#0d1620;font-size:11px}@media(max-width:760px){.workspace{height:auto;min-height:calc(100vh - 58px);grid-template-columns:1fr}.pane{height:75vh}.pane+ .pane{border-left:0;border-top:1px solid #293543}header span{display:none}}
+</style></head><body><header><strong>THE LAST HARBOR · STUDIO</strong><span>EDIT CODE · SEE THE LIVE PREVIEW</span></header><main class="workspace"><section class="pane"><div class="bar"><span>01 / HTML · CSS · JS</span><button id="download">DOWNLOAD index.html</button></div><textarea id="editor" spellcheck="false">&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;
+&lt;title&gt;The Last Harbor — Lumo × Deep&lt;/title&gt;
+&lt;style&gt;
+:root{--ink:#eaf0f5;--muted:#a8b7c5;--night:#07111d;--sea:#102b40;--gold:#d9c59a;--line:#ffffff22}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--ink);font:16px/1.65 Georgia,serif}button{font:inherit;cursor:pointer}.top{position:fixed;z-index:10;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:#07111dcc;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);font:12px Arial;letter-spacing:.18em}.top a{color:var(--gold);text-decoration:none}.hero{min-height:100vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:100px 20px 50px;background:radial-gradient(ellipse at 50% 85%,#24516a 0,#10283d 35%,#07111d 72%)}.moon{position:absolute;width:120px;height:120px;border-radius:50%;background:#e9e1c9;box-shadow:0 0 65px #e9e1c955;right:15%;top:18%}.stars{position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:97px 83px;opacity:.35;animation:twinkle 4s infinite alternate}@keyframes twinkle{to{opacity:.7}}.hero-content{position:relative;z-index:2;max-width:780px}.eyebrow{font:11px Arial;letter-spacing:.35em;color:var(--gold)}h1{font-size:clamp(48px,9vw,100px);font-weight:400;line-height:.98;letter-spacing:-.04em;margin:22px 0}h1 span{color:var(--gold);font-style:italic}.sub{color:var(--muted);max-width:580px;margin:0 auto 28px}.cta,.navbtn{border:1px solid #d9c59a88;color:var(--gold);background:transparent;padding:12px 20px;letter-spacing:.12em;font:11px Arial;text-transform:uppercase}.cta:hover,.navbtn:hover{background:#d9c59a18}.ocean{position:absolute;bottom:-40px;left:-10%;width:120%;height:170px;background:repeating-linear-gradient(174deg,#2c5b70 0 2px,#16374d 3px 13px,#0b2032 14px 24px);opacity:.65;transform:rotate(-2deg);animation:water 7s ease-in-out infinite alternate}@keyframes water{to{transform:translateX(3%) rotate(1deg)}}.boat-wrap{margin:38px auto 0;width:min(520px,90vw);height:150px;position:relative;animation:float 4s ease-in-out infinite}.boat{position:absolute;left:10%;right:10%;bottom:26px;height:70px;background:linear-gradient(#9e8d75,#4d4c4a);clip-path:polygon(0 0,100% 0,83% 100%,17% 100%);border-bottom:4px solid #d9c59a}.sail{position:absolute;left:48%;bottom:95px;width:0;height:0;border-bottom:115px solid #e5dfcf;border-left:0 solid transparent;border-right:80px solid transparent;filter:drop-shadow(0 5px 8px #0008)}.sail:after{content:"";position:absolute;left:3px;top:14px;width:0;height:0;border-bottom:90px solid #b9c3c8;border-right:60px solid transparent}.mast{position:absolute;left:48%;bottom:91px;height:125px;width:3px;background:#c7b99e}@keyframes float{50%{transform:translateY(-9px) rotate(1deg)}}.section{padding:95px 22px;max-width:900px;margin:auto}.section h2{font-size:clamp(30px,5vw,48px);font-weight:400;margin:0 0 12px}.kicker{font:10px Arial;letter-spacing:.3em;color:var(--gold)}.intro{color:var(--muted);max-width:680px}.chapter{border-top:1px solid var(--line);padding:26px 0;display:grid;grid-template-columns:70px 1fr;gap:16px}.num{font:12px Arial;color:var(--gold);letter-spacing:.1em;padding-top:7px}.chapter h3{font-size:22px;font-weight:400;margin:0 0 7px}.chapter p{color:#c3ced7;margin:0;max-width:700px}.quote{font-size:clamp(22px,4vw,34px);line-height:1.45;color:#e8dfce;border-left:1px solid var(--gold);padding:8px 0 8px 25px;margin:35px 0}.storm{background:linear-gradient(180deg,#07111d,#172b3c,#07111d);position:relative;overflow:hidden}.storm:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(110deg,transparent 0 70px,#ffffff0b 71px 72px);animation:rain .4s linear infinite}@keyframes rain{to{background-position:0 70px}}.storm .section{position:relative}.stormbtn{margin-top:20px}.repair{display:none;margin-top:20px;padding:18px;border:1px solid #d9c59a66;color:#d8e0e6}.repair.show{display:block}.letter{background:linear-gradient(140deg,#152b3b,#0b1826);border:1px solid var(--line);padding:clamp(22px,5vw,48px);margin-top:28px;box-shadow:0 20px 70px #0005}.letter p{color:#d6dfe5}.letter .telugu{font-size:19px;line-height:2.1;white-space:pre-line}.closing{text-align:center;padding:100px 20px 120px;background:radial-gradient(ellipse,#24475b,#07111d 65%)}.closing h2{font-size:clamp(34px,7vw,70px);font-weight:400;color:var(--gold)}.closing p{color:var(--muted)}.footer{font:10px Arial;letter-spacing:.18em;color:#8093a4;text-align:center;padding:25px;border-top:1px solid var(--line)}@media(max-width:600px){.top{padding:12px 16px}.chapter{grid-template-columns:42px 1fr}.moon{width:75px;height:75px;right:9%;top:16%}.section{padding:70px 20px}}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header class="top"&gt;&lt;span&gt;LUMO × DEEP&lt;/span&gt;&lt;a href="#chapters"&gt;26 CHAPTERS&lt;/a&gt;&lt;/header&gt;
+&lt;section class="hero" id="home"&gt;&lt;div class="stars"&gt;&lt;/div&gt;&lt;div class="moon"&gt;&lt;/div&gt;&lt;div class="hero-content"&gt;&lt;div class="eyebrow"&gt;A STORY ABOUT TRUST, WEATHER &amp; THE WAY HOME&lt;/div&gt;&lt;h1&gt;THE LAST&lt;br&gt;&lt;span&gt;HARBOR&lt;/span&gt;&lt;/h1&gt;&lt;p class="sub"&gt;Not a promise that the sea will always be calm. A promise to meet the sea with honesty, courage, and two people willing to row.&lt;/p&gt;&lt;button class="cta" onclick="document.querySelector('#chapters').scrollIntoView({behavior:'smooth'})"&gt;Begin the journey&lt;/button&gt;&lt;div class="boat-wrap"&gt;&lt;div class="mast"&gt;&lt;/div&gt;&lt;div class="sail"&gt;&lt;/div&gt;&lt;div class="boat"&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="ocean"&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class="section"&gt;&lt;div class="kicker"&gt;BEFORE WE SET SAIL&lt;/div&gt;&lt;h2&gt;A boat is more than wood.&lt;/h2&gt;&lt;p class="intro"&gt;It can carry plans, questions, hope, and the quiet work of learning each other. But a boat is not magic. It needs care, direction, repairs, and people who choose to communicate.&lt;/p&gt;&lt;div class="quote"&gt;“Trust is not pretending that nothing can go wrong. Trust is being truthful about what can go wrong—and choosing to face it wisely.”&lt;/div&gt;&lt;/section&gt;
+&lt;section id="chapters" class="section"&gt;&lt;div class="kicker"&gt;THE JOURNEY / 01—26&lt;/div&gt;&lt;h2&gt;Twenty-six small answers.&lt;/h2&gt;&lt;p class="intro"&gt;Read them slowly. Every chapter is one part of the answer: not perfect words, but a steady way forward.&lt;/p&gt;&lt;div id="chapterList"&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class="storm"&gt;&lt;div class="section"&gt;&lt;div class="kicker"&gt;THE WEATHER CHANGES&lt;/div&gt;&lt;h2&gt;When the storm arrives.&lt;/h2&gt;&lt;p class="intro"&gt;A storm can frighten us, but panic does not have to steer the boat. Slow down. Check what is damaged. Speak clearly. Make the next safe decision together.&lt;/p&gt;&lt;button class="cta stormbtn" id="stormButton"&gt;Meet the storm&lt;/button&gt;&lt;div class="repair" id="repairText"&gt;The boat has scratches, not an ending. We pause, check the damage, repair what can be repaired, and ask for help when we need it. We do not pretend the damage is nothing—and we do not call the whole journey worthless because of it.&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class="section"&gt;&lt;div class="kicker"&gt;THE LETTER / FROM LUMO&lt;/div&gt;&lt;h2&gt;For Deep.&lt;/h2&gt;&lt;div class="letter"&gt;&lt;p class="telugu"&gt;Deep,
+
+మన ప్రయాణం ఎప్పుడూ ప్రశాంతంగా ఉంటుందని నేను చెప్పలేను. సముద్రంలో అలలు ఉంటాయి, కొన్నిసార్లు తుఫానులు కూడా వస్తాయి. కానీ ప్రతి సమస్యను భయంతోనే చూడాల్సిన అవసరం లేదు.
+
+పడవ మునిగిపోతుందేమో అని భయపడితే, ముందుగా దాన్ని ఎలా చూసుకోవాలో నేర్చుకుందాం. దాన్ని మన ఒడ్డుకే కట్టేయడం ఒక్కటే పరిష్కారం కాదు. ప్రయాణం చేయాలంటే కొంత ధైర్యం, కొంత నమ్మకం అవసరం.
+
+పడవను వదిలేస్తే అది తిరిగి ఎలా వస్తుంది అని నువ్వు అడిగావు. నా సమాధానం ఇదే: మనం ఒకరినొకరు ఊహలతో పరీక్షించకుండా, నిజాయితీగా మాట్లాడాలి. దారి తప్పితే చెప్పాలి. దూరం కావాల్సి వస్తే కారణం వివరించాలి. తిరిగి కలవాలనుకుంటే దానికి ఇద్దరి ప్రయత్నం ఉండాలి.
+
+తుఫాను వచ్చి పడవ దెబ్బతింటే, దాన్ని అలాగే వాడాలని నేను అనను. ముందుగా ఆగి, ఏం దెబ్బతిందో చూసి, అవసరమైతే మరమ్మతు చేద్దాం. కొన్ని విషయాలు కొత్తగా నేర్చుకోవాలి; కొన్ని విషయాలకు సమయం ఇవ్వాలి. ప్రతి గాయం వెంటనే మాయమవ్వదు, కానీ దాన్ని పట్టించుకోకుండా వదిలేయాల్సిన అవసరమూ లేదు.
+
+నువ్వు చెప్పినట్టు, ప్రయాణంపై నమ్మకం లేకపోతే పడవ నీటిలో తేలే చెక్క ముక్కలా అనిపించవచ్చు. నాకు మాత్రం నమ్మకం అంటే కళ్లుమూసుకుని ముందుకు వెళ్లడం కాదు. మనం ఎక్కడికి వెళ్తున్నామో తెలుసుకోవడం, ఒకరి మాట ఒకరు వినడం, తప్పు జరిగితే ఒప్పుకోవడం, అవసరమైనప్పుడు విశ్రాంతి తీసుకోవడం.
+
+ఈ ప్రయాణంలో నువ్వు ఒంటరిగా అన్నింటినీ మోయాల్సిన అవసరం లేదు. నేనూ అన్నింటినీ ఒంటరిగా సరిచేయగలనని చెప్పను. మనిద్దరం మన బాధ్యతలను తీసుకుంటూ, ఒకరికొకరం గౌరవం ఇస్తూ ముందుకు సాగుదాం.
+
+పడవ మనది అయితే, దాని సంరక్షణ కూడా మనిద్దరి బాధ్యత. సముద్రం ఎప్పుడూ మన నియంత్రణలో ఉండదు. కానీ మన నిర్ణయాలు, మన మాటలు, మన ప్రయత్నాలు మాత్రం మన చేతుల్లో ఉంటాయి.
+
+నీ కలలను వదులుకోకు, Deep. నీ దారిలో నువ్వు ఎదుగు. నేను కూడా నా దారిలో ఎదుగుతాను. ఒకరినొకరు ఆపకుండా, అర్థం చేసుకుంటూ ప్రయాణిద్దాం.
+
+With care,
+Lumo&lt;/p&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class="closing"&gt;&lt;div class="eyebrow"&gt;THE SEA IS STILL WIDE&lt;/div&gt;&lt;h2&gt;And we can keep learning.&lt;/h2&gt;&lt;p&gt;Not fearless. Not flawless. Just honest, thoughtful, and willing to try.&lt;/p&gt;&lt;h2&gt;I Love YOUUUU DEEEP ♡&lt;/h2&gt;&lt;/section&gt;
+&lt;div class="footer"&gt;THE LAST HARBOR · LUMO × DEEP · NO AUDIO · MADE WITH CARE&lt;/div&gt;
+&lt;script&gt;
+const chapters=[
+["The boat","A boat is a way to travel, not a guarantee that nothing will happen."],
+["The fear of sinking","Fear deserves to be heard. It should help us prepare, not make every decision for us."],
+["The shore","A safe shore matters. It is a place to rest, repair, and remember why we began."],
+["Locked forever?","Keeping a boat tied forever may protect it from waves, but it also keeps it from its purpose."],
+["The open sea","Going forward does not mean ignoring risks. It means understanding them and choosing carefully."],
+["Leaving the boat","If someone needs space, they should communicate instead of disappearing and expecting the other person to guess."],
+["The way back","A return needs honesty, willingness, and effort from both sides. It cannot be demanded from only one person."],
+["The storm","Storms are part of the sea. They are not proof that the journey was a mistake."],
+["The damaged boat","Damage should be examined. We do not call a damaged boat useless before understanding what it needs."],
+["Repair","Some repairs need time, patience, and outside help. Asking for help is responsible, not weak."],
+["The crew","Two people can support each other without making one person responsible for everything."],
+["Trust","Trust grows when words and actions match over time."],
+["Not blind faith","Real trust leaves room for questions, boundaries, and clear thinking."],
+["Honest signals","Say what is wrong before silence turns a small problem into a bigger one."],
+["The map","Shared direction matters, but each person still gets to have their own goals."],
+["The compass","Values help us choose when the weather makes the route unclear."],
+["The anchor","An anchor is useful when we need to pause. It is not meant to keep us stuck forever."],
+["The lighthouse","A lighthouse does not row the boat. It helps us see where safety may be."],
+["The night","Uncertainty feels larger in the dark. We can wait for clearer light before deciding."],
+["The next wave","We do not need to solve the whole ocean today. We only need to choose the next wise step."],
+["The pause","Rest is part of a good journey. Tired people deserve time to recover."],
+["The lesson","A difficult chapter can teach us without defining the whole story."],
+["The choice","Staying, changing course, or taking space should be honest choices—not tests."],
+["The promise","A promise matters when it is realistic, mutual, and supported by actions."],
+["The horizon","The future is not fully known. We can still meet it with care and responsibility."],
+["Our harbor","Home is not a chain around the boat. It is a place where both can return freely and safely."]
+];
+document.getElementById('chapterList').innerHTML=chapters.map((c,i)=&gt;`&lt;article class="chapter"&gt;&lt;div class="num"&gt;${String(i+1).padStart(2,'0')}&lt;/div&gt;&lt;div&gt;&lt;h3&gt;${c[0]}&lt;/h3&gt;&lt;p&gt;${c[1]}&lt;/p&gt;&lt;/div&gt;&lt;/article&gt;`).join('');
+document.getElementById('stormButton').addEventListener('click',()=&gt;{document.getElementById('repairText').classList.toggle('show');document.querySelector('.storm').classList.toggle('active')});
+&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;</textarea><div class="hint">Edit the code above. The preview refreshes automatically.</div></section><section class="pane"><div class="bar"><span>02 / LIVE PREVIEW</span><button id="refresh">REFRESH</button></div><iframe id="preview" title="Website preview"></iframe></section></main><script>
+const editor=document.getElementById('editor'),frame=document.getElementById('preview');
+function render(){frame.srcdoc=editor.value}
+let timer;editor.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(render,350)});
+document.getElementById('refresh').onclick=render;
+document.getElementById('download').onclick=()=>{const blob=new Blob([editor.value],{type:'text/html'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='index.html';a.click();URL.revokeObjectURL(a.href)};
+render();
+</script></body></html>
